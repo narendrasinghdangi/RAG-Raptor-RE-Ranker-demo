@@ -1,0 +1,22 @@
+[project]
+name = "rag-raptor-re-ranker-demo"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "black>=25.12.0",
+    "cohere>=5.20.1",
+    "langchain>=1.2.0",
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.1.6",
+    "langchain-postgres>=0.0.16",
+    "pinecone-client>=6.0.0",
+    "psycopg2-binary>=2.9.11",
+    "pymupdf>=1.26.7",
+    "python-dotenv>=1.2.1",
+    "scikit-learn>=1.7.2",
+    "streamlit>=1.52.2",
+    "tiktoken>=0.12.0",
+    "umap-learn>=0.5.9.post2",
+]

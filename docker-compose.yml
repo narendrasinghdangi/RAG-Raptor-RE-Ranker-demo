@@ -1,0 +1,15 @@
+services:
+  RAG-Raptor-RE-Ranker-demo:
+    image: RAG-Raptor-RE-Ranker-demo:latest
+    container_name: RAG-Raptor-RE-Ranker-demo_container
+    ports:
+      - 8081:8081
+    env_file:
+      - .env
+    networks:
+      - RAG-Raptor-RE-Ranker-demo_network
+    restart: always
+
+networks:
+  RAG-Raptor-RE-Ranker-demo_network:
+    driver: bridge

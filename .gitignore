@@ -1,0 +1,15 @@
+.env
+.env.stage
+.env.prod
+__pycache__
+
+test.ipynb
+.venv/
+tools_example.py
+/.vscode/settings.json
+
+/docs/*.py
+test.py
+
+logs/
+api/
